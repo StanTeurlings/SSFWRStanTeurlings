@@ -1,0 +1,31 @@
+﻿@model SSFWRStanTeurlings.Models.MealPackagesViewModel
+
+@{
+    ViewData["Title"] = "Pakketdetails";
+    Layout = "_Layout";
+}
+
+<div class="meal-package-container">
+    <div class="meal-package-details">
+        <h1>@Model.Name</h1>
+        <p><strong>City:</strong> @Model.City</p>
+        <p><strong>Canteen:</strong> @Model.Canteen</p>
+        <p><strong>Collection Date:</strong> @Model.CollectionDateTime.ToString("yyyy-MM-dd HH:mm")</p>
+        <p><strong>Contains Alcohol:</strong> @(Model.ContainsAlcohol ? "Yes" : "No")</p>
+        <p><strong>Price:</strong> €@Model.Price.ToString("F2")</p>
+        <p><strong>Meal Type:</strong> @Model.MealType</p>
+        <p><strong>Voorbeeldproducten:</strong></p>
+        <div class="product-list">
+            @foreach (var product in Model.Products)
+            {
+                <div class="product-item">
+                    <img src="@product.Image" alt="@product.Name" class="product-image" />
+                    <div class="product-name">@product.Name</div>
+                </div>
+            }
+        </div>
+        <a href="@Url.Action("StudentHomepage", "Home")" class="btn btn-primary">Reserveren</a>
+    </div>
+
+
+</div>

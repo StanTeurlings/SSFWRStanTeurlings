@@ -1,0 +1,346 @@
+/* Global Settings */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+    }
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* Typography */
+h1 {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #527558;
+    font-family: Arial, sans-serif;
+}
+
+label {
+    font-family: Arial, sans-serif;
+}
+
+strong {
+    font-family: Arial, sans-serif;
+
+}
+
+/* Focus Styles */
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+/* Navbar */
+.navbar {
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.container-fluid {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0;
+}
+
+    .container-fluid > a {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+    }
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    padding: 0;
+}
+
+.bg-white {
+    background-color: #C6002A !important;
+}
+
+.navbar-title {
+    font-size: 2em;
+    margin-left: 20px;
+    color: white;
+}
+
+.navbar > .container-fluid {
+    justify-content: left;
+}
+
+#navLogo {
+    height: 100px;
+    width: auto;
+}
+
+#profileIcon {
+    height: 60px;
+    width: auto;
+}
+
+a#profileIcon {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+
+/* Tabs */
+.tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 0;
+    border-radius: 10px;
+    background-color: #527558;
+    color: white;
+    font-size: 1.5em;
+    text-align: center;
+    width: 100%;
+}
+
+    .tab:hover {
+        color: white;
+        text-decoration: none;
+        background-color: #456b4a !important;
+        border-color: #456b4a !important;
+    }
+
+/* Login Page */
+#LoginLogo {
+    height: 250px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+#LoginPage {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.form-control {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+#LoginButtons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    width: 500px;
+}
+
+/* Register Page */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    height: 100vh;
+}
+
+.back-button {
+    position: absolute;
+    top: 20;
+    left: 20px;
+}
+
+#RegisterLogo {
+    height: 200px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+#RegisterPage {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+
+.register-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 600px;
+    background-color: white;
+    padding: 25px;
+}
+
+.form-group {
+    width: 100%;
+}
+
+.form-control {
+    width: 100%;
+}
+
+.btn-row {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.btn-custom {
+    padding: 10px 20px;
+}
+
+/* Button Styles */
+a.btn-primary, .btn-primary {
+    display: inline-block;
+    color: white !important;
+    background-color: #527558 !important;
+    border: 1px solid #527558 !important;
+    text-align: center;
+    padding: 12px 20px !important;
+    font-size: 1.1em !important;
+    border-radius: 5px !important;
+    transition: background-color 0.3s ease !important;
+    width: 48%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+    a.btn-primary:hover, .btn-primary:hover {
+        background-color: #456b4a !important;
+        border-color: #456b4a !important;
+        color: white !important;
+    }
+
+/* Meal Package Styles */
+.meal-package {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    text-align: left;
+}
+
+.meal-package-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+    .meal-package-link:hover .meal-package {
+        border-color: #527558;
+        background-color: #51B561;
+        color: white;
+    }
+
+.meal-package-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.meal-package-details {
+    flex: 1;
+}
+
+
+/* Product List */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+/* Product Item */
+.product-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px;
+    width: 120px;
+    height: 160px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    max-height: 100px;
+    border-radius: 8px;
+    margin-bottom: auto;
+}
+
+.product-name {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* New MealPackage */
+.form-group.form-check {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-check-label {
+    margin: 0;
+}
+
+.form-check-input {
+    margin-left: auto;
+}
+
+.form-group label {
+    font-family: Arial, sans-serif !important;
+}

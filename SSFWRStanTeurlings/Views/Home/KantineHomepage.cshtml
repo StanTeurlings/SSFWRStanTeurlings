@@ -1,0 +1,52 @@
+﻿@model List<SSFWRStanTeurlings.Models.MealPackagesViewModel>
+
+@{
+    ViewData["Title"] = "Homepagina";
+    Layout = "_KatineLayout";
+}
+
+<div class="text-center">
+    <a href="@Url.Action("NewMealPackage", "Home")" class="tab">+</a>
+    <div class="meal-packages">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var package in Model)
+            {
+                <a href="@Url.Action("KantineMealPackageDetails", "Home", new { id = package.MealPackageId })" class="meal-package-link">
+                    <div class="meal-package">
+                        <h2>@package.Name</h2>
+                        <p><strong>Stad:</strong> @package.City</p>
+                        <p><strong>Kantine:</strong> @package.Canteen</p>
+                        <p><strong>Ophaaltijd:</strong> @package.CollectionDateTime.ToString("dd-MM-yyyy HH:mm")</p>
+                        <p><strong>Bevat alcohol:</strong> @(package.ContainsAlcohol ? "Ja" : "Nee")</p>
+                        <p><strong>Prijs:</strong> €@package.Price.ToString("F2")</p>
+                        <p><strong>Type maaltijd:</strong> @package.MealType</p>
+                        <p>
+                            <strong>Producten:</strong>
+                            @if (package.Products != null && package.Products.Any())
+                            {
+                                <span>
+                                    @foreach (var product in package.Products)
+                                    {
+                                        @product.Name @if (product != package.Products.Last())
+                                        {
+                                            <span>, </span>
+                                        }
+                                    }
+                                </span>
+                            }
+                            else
+                            {
+                                <span>Geen producten beschikbaar.</span>
+                            }
+                        </p>
+                    </div>
+                </a>
+            }
+        }
+        else
+        {
+            <strong>Geen maaltijden beschikbaar.</strong>
+        }
+    </div>
+</div>

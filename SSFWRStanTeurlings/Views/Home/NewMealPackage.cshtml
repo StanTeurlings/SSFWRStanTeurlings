@@ -1,0 +1,69 @@
+﻿@{
+    ViewData["Title"] = "Nieuw pakket";
+    Layout = "_KatineLayout";
+}
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+<div class="page-container">
+    <div class="register-container text-center">
+        <h1>Nieuw pakket</h1>
+
+        <!-- Soort pakket combobox -->
+        <div class="form-group">
+            <label><strong>Soort pakket</strong></label>
+            <select class="form-control">
+                <option value="">Selecteer een soort pakket</option>
+                <option value="Pakket1">Pakket 1</option>
+                <option value="Pakket2">Pakket 2</option>
+            </select>
+        </div>
+
+        <!-- Stad combobox -->
+        <div class="form-group">
+            <label><strong>Stad</strong></label>
+            <select class="form-control">
+                <option value="">Selecteer een stad</option>
+                <option value="Stad1">Stad 1</option>
+                <option value="Stad2">Stad 2</option>
+            </select>
+        </div>
+
+        <!-- Katine combobox -->
+        <div class="form-group">
+            <label><strong>Kantine</strong></label>
+            <select class="form-control">
+                <option value="">Selecteer een katine</option>
+                <option value="Katine1">Katine 1</option>
+                <option value="Katine2">Katine 2</option>
+            </select>
+        </div>
+
+        <!-- Tijdstip ophalen input -->
+        <div class="form-group">
+            <label><strong>Tijdstip ophalen</strong></label>
+            <input type="time" class="form-control" value="00:00">
+        </div>
+
+        <!-- Alcoholbevattend checkbox -->
+        <div class="form-group form-check d-flex justify-content-between align-items-center">
+            <label class="form-check-label" for="alcoholCheckbox"><strong>Alcoholbevattend</strong></label>
+            <input type="checkbox" class="form-check-input" id="alcoholCheckbox">
+        </div>
+
+        <!-- Soort pakket combobox (repeated) -->
+        <div class="form-group">
+            <label><strong>Soort pakket</strong></label>
+            <select class="form-control">
+                <option value="">Selecteer een soort pakket</option>
+                <option value="Pakket1">Pakket 1</option>
+                <option value="Pakket2">Pakket 2</option>
+            </select>
+        </div>
+
+        <!-- Toevoegen Button -->
+        <div class="btn-row">
+            <a href="@Url.Action("KantineHomepage", "Home")" class="btn btn-primary btn-custom">Toevoegen</a>
+        </div>
+    </div>
+</div>

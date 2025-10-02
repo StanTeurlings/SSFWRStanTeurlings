@@ -1,0 +1,35 @@
+﻿@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = null;
+}
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+<div class="text-danger" asp-validation-summary="All"></div>
+
+<div class="text-center" id="LoginPage">
+    <h1>Welkom bij:</h1>
+    <img src="~/images/SSWFRLoginLogo.png" id="LoginLogo" />
+    <form asp-action="Login" asp-controller="Account" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="ReturnUrl" />
+
+        <div class="form-group">
+            <input asp-for="Number" class="form-control" placeholder="Nummer" />
+            <div><span asp-validation-for="Number" class="text-danger"></span></div>
+        </div>
+
+        <div class="form-group">
+            <input asp-for="Password" class="form-control" type="password" placeholder="Wachtwoord" />
+            <div><span asp-validation-for="Password" class="text-danger"></span></div>
+        </div>
+
+        <div id="LoginButtons" class="btn-row">
+            <a href="@Url.Action("Register", "Account")" class="btn btn-primary btn-custom">Aanmelden</a>
+            <a href="@Url.Action("StudentHomepage", "Home")" class="btn btn-primary btn-custom">Inloggen</a>
+        </div>
+        <br />
+        <a href="@Url.Action("KantineHomepage", "Home")" class="btn btn-primary btn-custom">Kantine</a>
+    </form>
+</div>

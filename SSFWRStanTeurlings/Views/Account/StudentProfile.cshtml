@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Profiel";
+}
+
+@* @model SSFWRStanTeurlings.Models.ProfileViewModel
+ *@
+<div>
+    <p>
+        <strong>Naam:</strong>
+@*         @Model.Name
+ *@    </p>
+    <p>
+        <strong>Nummer:</strong>
+@*         @Model.Number
+ *@    </p>
+    <p>
+        <strong>Geboortedatum:</strong>
+@*         @Model.Birthdate.ToShortDateString()
+ *@    </p>
+    <p>
+        <strong>E-mail:</strong>
+@*         @Model.Email
+ *@    </p>
+    <p>
+        <strong>Stad:</strong>
+@*         @Model.City
+ *@    </p>
+    <p>
+        <strong>Telefoonnummer:</strong>
+@*         @Model.PhoneNumber
+ *@    </p>
+    <a href="~/Account/Login" class="btn btn-primary btn-custom">Uitloggen</a>
+</div>
